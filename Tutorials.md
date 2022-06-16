@@ -1,6 +1,6 @@
 This is a short tutorial to use ``raadpy``. It is meant as a short guide to understand how the package is structured and what are the main modules one can work with.
 
-## Load arrays of events from filenames
+# Load arrays of events from filenames
 
 With ``raadpy`` you can load events and convert them to a powerful python friendly format simply by using the filename. In this example, we will load a set of TGF's from the *Fermi* mission and then we will examine what we can do with this dataset.
 
@@ -115,7 +115,7 @@ array([[ -87.6833,   13.    ],
 
 still a numpy array is returned with the appropriate entries as described above. 
 
-## Plot events on interactive maps
+# Plot events on interactive maps
 
 With ``raadpy`` you can plot ``arrays`` in interactive maps using [``plotly``](https://plotly.com/). In this example, we will load the path of the cubesat and plot it on an interactive javascript map.
 
@@ -142,7 +142,7 @@ The output looks like this
 But the only difference is that in the python environment this is actually a 3D model that you can move, export into an image, html interactive file, or even animation!
 
 
-## Automatically obtain lighting strikes near events
+# Automatically obtain lighting strikes near events
 
 To automatically obtain lightning strikes near events one can simply load a set of events, just like the *Fermi* TGFs loaded in the first example, and with a couple more commands the nearest lightnings will show up. This is at the code below
 
@@ -191,7 +191,7 @@ Data Downloaded Successfully
 
 The warning is not a big deal as it is simply saying that the website the data is downloaded from can only get the lightnings at intervals of 5 minutes. Therefore it is rebasing the search of lightnings to a 5-minute interval between them. Then the nearest lightnings are printed, and finally, an interactive map of the lightnings is shown.
 
-## One-line reading of the Light-1 payload buffers
+# One-line reading of the Light-1 payload buffers
 
 Perhaps one of the most useful features of the ``raadpy`` library is that it can read the buffers of the Light-1 Payload with one-line commands, as well as filter the events accordingly. 
 
@@ -247,7 +247,7 @@ IMAGE
 > **_NOTE:_**  There are two different ways that the buffers are encoded. If one wants to decode the Buffers for the VETO and NONVETO they must include ``STUPID=True`` as an argument on ``rp.get_dict()`` to specify the decoding method.
 
 
-## Easy timestamp correction
+# Easy timestamp correction
 
 As we know the corruption of the timestamp signal poses a major issue for the analysis of the Light-1 data. The algorithm derived to correct the timestamps is included in the library and can be invoked on a set of ``orbit`` data and ``buffer`` data like so
 
