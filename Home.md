@@ -1,3 +1,11 @@
+![raadpy](https://img.shields.io/badge/raadpy-Active-green?style=for-the-badge)
+
+![Format](https://img.shields.io/pypi/format/raadpy?style=flat-square) 
+![PyPI Release](https://img.shields.io/pypi/v/raadpy?style=flat-square)
+![PyPI - Python Version](https://img.shields.io/pypi/pyversions/raadpy?style=flat-square)
+![GitHub release (latest SemVer)](https://img.shields.io/github/v/release/nyuad-astroparticle/raadpy?style=flat-square)
+![GitHub](https://img.shields.io/github/license/nyuad-astroparticle/raadpy?style=flat-square)
+
 # Welcome to the raadpy wiki!
 
 This is a python package with the necessary libraries to conduct an analysis of the raw data obtained from the RAAD detector onboard the Light-1 cubesat mission.
