@@ -12,6 +12,10 @@ This is a python package with the necessary libraries to conduct an analysis of 
 
 In this wiki you can find everything from installation instructions to tutorials on how to use this package in multiple ways to conduct an analysis for the Light-1 mission.
 
+# Complete python documentation
+
+Do you want documentation of every function, it's inputs, outputs, and source code? You can find it in an easily manageable way here: [https://nyuad-astroparticle.github.io/raadpy](https://nyuad-astroparticle.github.io/raadpy)
+
 # I need help!
 
 If you need resources about performing an analysis with raadpy here are some very useful links:
@@ -21,6 +25,7 @@ If you need resources about performing an analysis with raadpy here are some ver
 3. [Install the python environment for the analysis using conda](https://github.com/nyuad-astroparticle/raad/blob/main/Conda_Environment_Installation/README.md)
 4. [Install ``raadpy`` on your computer](https://github.com/nyuad-astroparticle/raadpy/wiki/Installation)
 5. [Learn how to use ``raadpy`` for various analyses](https://github.com/nyuad-astroparticle/raadpy/wiki/Tutorials)
+6. [Full ``raadpy`` documentation](https://nyuad-astroparticle.github.io/raadpy)
 
 # What can you do with ``raadpy``?
 
